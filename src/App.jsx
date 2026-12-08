@@ -1,11 +1,28 @@
-import Hero from "./Hero";
-import Navbar from "./Navbar";
-import About from "./About";
-import Services from "./Services";
-import Work from "./Work";
-import Contact from "./Contact";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+import Hero from "./components/sections/Hero";
+import Navbar from "./components/layout/Navbar";
+import About from "./components/sections/About";
+import Services from "./components/sections/Services";
+import Work from "./components/sections/Work";
+import Contact from "./components/sections/Contact";
 
 export default function App() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const targetId = location.state?.scrollTo;
+    if (targetId) {
+      const targetElement = document.getElementById(targetId);
+      if (targetElement) {
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: "smooth",
+        });
+      }
+    }
+  }, [location]);
+
   return (
     <div className="flex flex-col">
       <Navbar />

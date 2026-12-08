@@ -42,7 +42,7 @@
 // export default About;
 
 import React from 'react';
-import abt_img from './images/about.jpg';
+import abt_img from '../../assets/images/about.jpg';
 
 const About = () => {
   return (

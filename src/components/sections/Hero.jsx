@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
-import hero from './images/Hero_Section_Pic.jpg';
+import hero from '../../assets/images/Hero_Section_Pic.jpg';
 import { motion } from "framer-motion";
-import heroResponsive from './images/Hero_Section_Pic_Responsive.jpg'
+import heroResponsive from '../../assets/images/Hero_Section_Pic_Responsive.jpg'
 
 const wordsArray = ["Professor", "Researcher", "Developer"];
 

@@ -1,7 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import { FaLinkedin, FaTwitter, FaGithub, FaFacebook, FaEnvelope, FaPhone, FaClock, FaMapMarkerAlt } from "react-icons/fa";
-import locimg from "./images/location.png";
+import locimg from "../../assets/images/location.png";
 import { Link } from "react-router-dom";
 
 const Contact = () => {
